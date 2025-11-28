@@ -1,0 +1,3 @@
+# Use jsonzstd as the default rpmdb backend
+# This backend is optimized for container/image builds with smaller database size
+%_db_backend jsonzstd

@@ -1,0 +1,14 @@
+diff -up rpm-6.0.0/macros.in.orig rpm-6.0.0/macros.in
+--- rpm-6.0.0/macros.in.orig
++++ rpm-6.0.0/macros.in
+@@ -794,7 +794,9 @@ package or when debugging this package.\
+   %{?_javaclasspath:CLASSPATH=\"%{_javaclasspath}\"\
+   export CLASSPATH}\
+   PKG_CONFIG_PATH=\"${PKG_CONFIG_PATH}:%{_libdir}/pkgconfig:%{_datadir}/pkgconfig\"\
+-  export PKG_CONFIG_PATH
++  export PKG_CONFIG_PATH\
++  CONFIG_SITE=${CONFIG_SITE:-NONE}\
++  export CONFIG_SITE
+
+ %___build_pre	\
+   . %{builddir}/rpmbuild.env\
